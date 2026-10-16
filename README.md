@@ -12,7 +12,7 @@ Currently I'm prototyping a web app called **Nota** that allows anyone to learn 
 The main idea is to help neurodivergent kids/people in general to create and have joy through music and technology.
 
 ## My Programming Timeline:
-- 2016 I started in Software Development studying Python with *Curso em Vídeo*.
+- 2017 I started in Software Development studying Python with *Curso em Vídeo*.
 - 2018 I started my front-end (HTML, CSS, JS) and SQL studies with *Curso em Vídeo*.
 - 2021 I learned web development with Django, FLask. I also learned OOP in Python and Git basics with *Alura*.
 - 2024 I enroll at *BYU Pathway* to pursue my Bachelor's degree in software development.
